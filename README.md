@@ -34,8 +34,8 @@ Baza: `vazifalar.db`, jadval: `vazifalar`
 Kompyuterda Python 3 o'rnatilgan bo'lishi kerak (qo'shimcha kutubxona kerak emas).
 
 ```
-git clone <repo-havolasi>
-cd <repo-papkasi>
+git clone https://github.com/shaxriyorkhan/uy-vazifalari-daftari.git
+cd uy-vazifalari-daftari
 python main.py
 ```
 
