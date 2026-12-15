@@ -1,27 +1,22 @@
-# Uy vazifalari daftari — AI uchun qoidalar
+# Uy vazifalari daftari — qoidalar
 
-Bu loyiha: uy vazifalarini SQLite bazada saqlaydigan konsol dastur (Python).
+Men uy vazifalarimni yozib boradigan dastur qilyapman. Python va SQLite
+ishlataman. Kod yozayotganda shu qoidalarga amal qil:
 
-## Qoidalar
+1. **Izohlarni o'zbekcha yoz.** Kodni o'zim o'qib tushunishim kerak, shuning uchun
+   izohlar, docstring'lar va menyudagi yozuvlar o'zbek tilida bo'lsin.
 
-1. **Izohlar o'zbekcha.** Koddagi barcha izohlar (`#`) va docstring'lar o'zbek tilida
-   yozilsin. Menyu va xabarlar ham o'zbekcha bo'lsin.
+2. **Baza nomi `vazifalar.db`, jadval nomi `vazifalar`.** Ustunlar: `id`, `fan`,
+   `vazifa`, `muddat`, `bajarildi`. Bu nomlarni o'zgartirma, boshqa nom o'ylab topma.
 
-2. **Baza va jadval nomi o'zgarmaydi.**
-   - Baza fayli: `vazifalar.db` (dastur fayli turgan papkada).
-   - Jadval: `vazifalar`.
-   - Ustunlar: `id`, `fan`, `vazifa`, `muddat`, `bajarildi`.
-   Boshqa nom o'ylab topma.
+3. **Xatolarni yashirma.** `except: pass` yoki bo'sh `except` yozma. Biror narsa
+   xato bo'lsa, ekranda nima xato bo'lganini ko'rishim kerak.
 
-3. **Xatolarni yashirma.** `except: pass` yoki bo'sh `except` yozma. Faqat aniq xatoni
-   ushla (masalan, `ValueError`) va foydalanuvchiga tushunarli xabar chiqar.
+4. **Dasturni o'zing ishga tushirma.** Kodni yozib berasan, ishga tushirib
+   tekshirishni men o'zim qilaman.
 
-4. **Dasturni o'zing ishga tushirma.** Kodni yozib ber, ishga tushirib tekshirishni
-   men o'zim qilaman.
+5. **`UPDATE` va `DELETE` da albatta `WHERE` bo'lsin.** Aks holda butun jadval
+   o'zgarib yoki o'chib ketadi. Qiymatlarni SQL ichiga qo'shib yozma, `?` orqali uzat.
 
-5. **`UPDATE` va `DELETE` faqat `WHERE` bilan.** Hech qachon butun jadvalni o'zgartirib
-   yoki o'chirib yuboradigan so'rov yozma. Qiymatlarni SQL ichiga to'g'ridan-to'g'ri
-   qo'shma, `?` belgisi bilan uzat.
-
-6. **Sodda yoz.** Faqat Python'ning standart kutubxonasi (`sqlite3`). Har bir ish
-   alohida funksiyada bo'lsin, men har bir qatorni tushuntirib bera olishim kerak.
+6. **Kodni sodda yoz.** Faqat `sqlite3` kutubxonasi. Har bir ish alohida funksiyada
+   bo'lsin, chunki himoyada har bir qatorni tushuntirib berishim kerak.
